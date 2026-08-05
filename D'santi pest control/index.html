@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>D'santi Pest Control</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-a"></div>
+    <div class="bg-orb orb-b"></div>
+
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">
+          <span class="brand-mark__inner">D</span>
+        </div>
+        <div>
+          <p class="brand-name">D'santi</p>
+          <p class="brand-sub">Pest Control</p>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <section class="hero-copy">
+        <div class="eyebrow">Green Shield Protection</div>
+        <h1 class="headline">
+          <span class="green">D'santi</span>
+          kills pests with power and precision.
+        </h1>
+        <p class="description">
+          Fast, safe, and high-impact pest control treatments for homes and businesses.
+          Our team brings a clean spray-tech finish and a bold green-brand energy to every job.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Book Treatment</a>
+          <a href="#services" class="btn btn-secondary">See Services</a>
+        </div>
+
+        <div class="stats">
+          <div>
+            <strong>24/7</strong>
+            <span>Response</span>
+          </div>
+          <div>
+            <strong>98%</strong>
+            <span>Shield Rate</span>
+          </div>
+          <div>
+            <strong>5★</strong>
+            <span>Service Care</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="hero-visual" aria-label="spray animation illustration">
+        <div class="mist-glow"></div>
+        <div class="impact-stage">
+          <div class="blue-panel"></div>
+          <div class="black-plate"></div>
+          <div class="red-panel"></div>
+          <div class="glow-burst"></div>
+        </div>
+
+        <img class="insect-asset" src="Insect.png" alt="Insect target" />
+      </section>
+    </main>
+
+    <section class="feature-strip" id="services">
+      <article>
+        <h3>Residential</h3>
+        <p>Kitchen, bedroom, and yard pest defense.</p>
+      </article>
+      <article>
+        <h3>Commercial</h3>
+        <p>Clean treatment plans for offices and stores.</p>
+      </article>
+      <article>
+        <h3>Rapid Spray</h3>
+        <p>On-demand control for insects and infestation zones.</p>
+      </article>
+    </section>
+
+    <section class="bottom-panel" id="why-us">
+      <div>
+        <p class="panel-kicker">Why D'santi</p>
+        <h2>Green energy. Sharp results. Clean finish.</h2>
+      </div>
+      <div class="panel-text">
+        <p>
+          D'santi Pest Control blends bold branding, quick response, and a power-spray effect
+          to make every visit feel protected, polished, and effective.
+        </p>
+      </div>
+    </section>
+
+    <section class="booking-panel" id="contact">
+      <div class="booking-copy">
+        <p class="panel-kicker">Book treatment</p>
+        <h2>Set your address. Book your visit.</h2>
+        <p class="booking-text">
+          Enter the customer details, choose the treatment type, and use the in-page address
+          portal to set the location directly inside the website.
+        </p>
+
+        <form class="booking-form" id="bookingForm">
+          <label>
+            <span>Full name</span>
+            <input type="text" name="name" placeholder="Jordan Stone" required />
+          </label>
+
+          <label>
+            <span>Phone</span>
+            <input type="tel" name="phone" placeholder="(555) 012-3456" required />
+          </label>
+
+          <label>
+            <span>Service type</span>
+            <select name="service">
+              <option>Residential Pest Control</option>
+              <option>Commercial Treatment</option>
+              <option>Rapid Spray Service</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Notes</span>
+            <textarea name="notes" rows="4" placeholder="Tell us where the issue is, what pest you’re targeting, and any access notes."></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Submit</button>
+          </div>
+
+          <div class="submit-note" id="submitNote" hidden>
+            Thanks for submitting. We have alerted the team and we will call you shortly.
+          </div>
+        </form>
+      </div>
+
+      <div class="map-portal">
+        <form class="map-search-form" id="mapSearchForm">
+          <label>
+            <span>My address portal</span>
+            <input id="mapQuery" type="text" placeholder="Enter your location" />
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-secondary">Set & Activate</button>
+          </div>
+        </form>
+
+        <div class="map-frame-wrap">
+          <iframe
+            id="mapFrame"
+            title="Address portal map"
+            src="https://www.google.com/maps?q=Accra%20Ghana&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+        <div class="map-meta">
+          <strong>Live address portal</strong>
+          <span id="mapStatus">Your address portal is ready.</span>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>D'santi Pest Control • Powerful spray. Proven protection.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
